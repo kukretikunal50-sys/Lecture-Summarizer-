@@ -1,0 +1,8 @@
+
+streamlit
+pdfplumber
+groq
+python-dotenv
+reportlab
+markdown
+beautifulsoup4
